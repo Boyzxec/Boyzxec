@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Boyzxec, Phantom Data Analyst">
+<defs>
+<clipPath id="frame"><rect width="1200" height="300" rx="14"/></clipPath>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3" cy="3" r="2.4" fill="#000"/></pattern>
+<linearGradient id="fadeDots" x1="0" y1="0" x2="1" y2="0"><stop offset="0.45" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="dotMask"><rect width="1200" height="300" fill="url(#fadeDots)"/></mask>
+<path id="star" d="M0,-20 L5,-6 L20,-6 L8,3 L12,18 L0,9 L-12,18 L-8,3 L-20,-6 L-5,-6Z"/>
+</defs>
+<style>
+.spin{animation:spin 40s linear infinite;transform-origin:960px 150px}
+.turn{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.slash{animation:slash .5s cubic-bezier(.2,.9,.3,1) both}
+@keyframes slash{from{transform:translateX(-900px)}to{transform:translateX(0)}}
+.pop{animation:pop .4s cubic-bezier(.2,1.8,.4,1) both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{opacity:0;transform:scale(3) rotate(-25deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+.jit{animation:jit .9s steps(2) infinite}
+@keyframes jit{0%,100%{transform:translate(0,0)}50%{transform:translate(1px,-2px)}}
+.float{animation:float 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(-6px) rotate(-2deg)}50%{transform:translateY(8px) rotate(2deg)}}
+.blink{animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+.fall{animation:fall 7s linear infinite}
+@keyframes fall{from{transform:translate(0,-60px) rotate(0)}to{transform:translate(-120px,380px) rotate(420deg)}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="300" fill="#d90614"/>
+
+<!-- sinar berputar -->
+<g class="spin" fill="#a8000d">
+<path d="M960,150 L1760,40 L1760,260Z"/><path d="M960,150 L1590,650 L1400,760Z"/><path d="M960,150 L1070,950 L850,950Z"/><path d="M960,150 L520,830 L330,710Z"/><path d="M960,150 L160,260 L160,40Z"/><path d="M960,150 L330,-350 L520,-460Z"/><path d="M960,150 L850,-650 L1070,-650Z"/><path d="M960,150 L1400,-520 L1590,-400Z"/>
+</g>
+<rect width="1200" height="300" fill="url(#dots)" mask="url(#dotMask)" opacity=".28"/>
+
+<!-- tebasan hitam dan putih -->
+<g class="slash">
+<path d="M-20,20 L690,42 L655,92 L760,104 L640,268 L-20,292Z" fill="#fff"/>
+<path d="M-20,36 L662,54 L628,100 L728,112 L622,250 L-20,276Z" fill="#0a0a0a"/>
+</g>
+
+<!-- kartu berjatuhan -->
+<g class="fall" style="animation-delay:-1s"><rect x="800" y="0" width="22" height="32" fill="#fff" stroke="#000" stroke-width="3"/></g>
+<g class="fall" style="animation-delay:-3.5s"><rect x="1150" y="0" width="18" height="26" fill="#000" stroke="#fff" stroke-width="2"/></g>
+<g class="fall" style="animation-delay:-5.2s"><rect x="730" y="0" width="16" height="24" fill="#000" stroke="#fff" stroke-width="2"/></g>
+
+<!-- nama: huruf potongan -->
+<g class="jit" font-family="Impact, 'Arial Black', sans-serif" font-size="70" text-anchor="middle">
+<g transform="translate(92,128) rotate(-8)"><g class="pop" style="animation-delay:.45s"><path d="M-36,-44 L34,-50 L38,40 L-32,44Z" fill="#fff"/><text y="25" fill="#000">B</text></g></g>
+<g transform="translate(168,134) rotate(6)"><g class="pop" style="animation-delay:.55s"><path d="M-32,-40 L34,-44 L30,42 L-36,38Z" fill="#d90614"/><text y="25" fill="#fff">O</text></g></g>
+<g transform="translate(240,126) rotate(-4)"><g class="pop" style="animation-delay:.65s"><path d="M-34,-46 L32,-40 L36,44 L-30,40Z" fill="#000" stroke="#fff" stroke-width="4"/><text y="25" fill="#fff">Y</text></g></g>
+<g transform="translate(312,133) rotate(7)"><g class="pop" style="animation-delay:.75s"><path d="M-30,-42 L36,-46 L32,40 L-34,44Z" fill="#fff"/><text y="25" fill="#d90614">Z</text></g></g>
+<g transform="translate(386,127) rotate(-9)"><g class="pop" style="animation-delay:.85s"><path d="M-36,-40 L30,-46 L36,42 L-32,40Z" fill="#d90614"/><text y="25" fill="#000">X</text></g></g>
+<g transform="translate(456,134) rotate(3)"><g class="pop" style="animation-delay:.95s"><path d="M-32,-46 L34,-42 L30,40 L-34,42Z" fill="#000" stroke="#fff" stroke-width="4"/><text y="25" fill="#fff">E</text></g></g>
+<g transform="translate(530,128) rotate(-6)"><g class="pop" style="animation-delay:1.05s"><path d="M-34,-42 L34,-46 L32,44 L-36,38Z" fill="#fff"/><text y="25" fill="#000">C</text></g></g>
+</g>
+
+<!-- subjudul -->
+<g transform="rotate(-2 330 210)">
+<g class="pop" style="animation-delay:1.3s">
+<path d="M72,188 L592,184 L578,220 L84,226Z" fill="#fff"/>
+<text x="330" y="214" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="27" letter-spacing="3" fill="#000">PHANTOM DATA ANALYST</text>
+</g>
+</g>
+<g class="pop" style="animation-delay:1.6s"><text x="90" y="254" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="700" fill="#fff">@Boyzxec · we will steal your insights ★</text></g>
+
+<!-- calling card -->
+<g transform="translate(940,150) rotate(9)">
+<g class="float">
+<rect x="-122" y="-86" width="260" height="184" fill="#000" opacity=".55"/>
+<rect x="-132" y="-96" width="260" height="184" fill="#fff"/>
+<rect x="-122" y="-86" width="240" height="164" fill="#d90614" stroke="#000" stroke-width="4"/>
+<!-- topeng -->
+<path d="M-74,-44 L-28,-34 L-2,-20 L24,-34 L70,-46 L50,-4 L20,6 L-2,-6 L-24,7 L-54,-3Z" fill="#000" stroke="#fff" stroke-width="3"/>
+<path d="M-50,-23 L-18,-18 L-28,-5 L-44,-9Z" fill="#fff"/>
+<path d="M46,-24 L14,-18 L24,-5 L40,-10Z" fill="#fff"/>
+<text x="-2" y="42" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="30" fill="#fff" stroke="#000" stroke-width="6" paint-order="stroke">TAKE YOUR</text>
+<text x="-2" y="72" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="30" fill="#000" stroke="#fff" stroke-width="6" paint-order="stroke">DATA!</text>
+</g>
+</g>
+
+<!-- bintang -->
+<g transform="translate(715,62) scale(1.5)"><use href="#star" class="turn" fill="#fff" stroke="#000" stroke-width="3"/></g>
+<g transform="translate(760,245)"><use href="#star" class="turn" fill="#000" stroke="#fff" stroke-width="2"/></g>
+<g transform="translate(1140,62) scale(1.2)"><use href="#star" class="turn" fill="#000" stroke="#fff" stroke-width="2"/></g>
+<g class="blink"><use href="#star" transform="translate(1110,250) scale(.8)" fill="#fff"/></g>
+<g class="blink" style="animation-delay:-.7s"><use href="#star" transform="translate(625,40) scale(.6)" fill="#000"/></g>
+</g>
+<rect x="2" y="2" width="1196" height="296" rx="14" fill="none" stroke="#000" stroke-width="4"/>
+</svg>
